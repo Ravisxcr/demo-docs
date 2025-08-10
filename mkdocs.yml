@@ -1,0 +1,17 @@
+site_name: My Docs
+theme:
+  name: material
+  palette:
+    - scheme: slate    # dark mode base
+      primary: green   # main color
+      accent: light green
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+      
+    - scheme: slate            # Dark mode
+      primary: green
+      accent: light green
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
